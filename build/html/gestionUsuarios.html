@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/styles.css">
+  <title>Document</title>
+</head>
+<body>
+    <header> 
+        <label> LOGO DE HENRY </label>
+        <nav>
+          <li><a href="../../01.HTML&CSS/index.html"> Home </a></li>
+          <li><a href="./generarContrasena.html"> Generar Contraseña </a></li>
+          <li><a href="./cajaFuerte.html"> Caja Fuerte </a></li>
+          <li><a href="./monitoreoActividad.html"> Monitoreo de Actividad </a></li>
+          <li><a href="./gestionUsuarios.html"> Gestion de Usuarios </a></li>
+        </nav>
+    </header>
+    <main>
+        <h1> Asistente De Seguridad </h1>
+        <section>
+            <article>
+                <h3> GESTION DE PERFILES </h3>
+                <h3> Ver Perfiles: </h3>
+                <select id="opcion">
+                  <option value=""> Seleccione una opcion </option>
+                  <option value="todo"> Todo </option>
+                  <option value="nombre"> Nombre </option>
+                  <option value="codigo"> Codigo </option>
+                  <option value="nivel"> Nivel </option>
+                  <option value="antiguedad"> Antiguedad </option>
+                </select>
+                <button id="ver"> Ver </button>
+                <hr>
+                <h3> Ver Perfiles por Antiguedad: </h3>
+                <button id="verAntiguedad"> Ver </button>
+                <hr>
+                <h3> Ver Administradores: </h3>
+                <button id="verAdministradores"> Ver </button>
+                <hr>
+                <h3> Modificar Acceso: </h3>
+                <label> Usuario: </label>
+                <input type="text" id="usuario">
+                <br>
+                <label> Nuevo codigo de acceso: </label>
+                <input type="text" id="codigo">
+                <br>
+                <button id="actualizarAcceso"> Actualizar </button>
+                <hr>
+
+            </article>
+
+            <article id="mostrar"></article>
+            
+        </section>
+    </main>
+</body>
+<script src="../public/bundle.js"></script>
+</html>

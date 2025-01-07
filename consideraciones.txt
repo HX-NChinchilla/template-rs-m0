@@ -1,0 +1,29 @@
+Este documento sera eliminado despues de su revision: 
+
+1. la carpeta de HTML y CSS contiene las primeras dos homeworks del PI, para html deben maquetar el figma propuesto
+  para la clase de CSS deben terminar de armar los estilos del figma y agregarlos en la carpeta de styles.
+
+2. Para el index.html tener en cuenta que las instrucciones para linkear correctamente las otras paginas html del resto del PI deben ser claras.
+  los links deben incluir si o si la siguiente ruta : 
+    - ../build/html/cajaFuerte.html
+  
+  quedando de la siguiente manera 
+      <a href="../build/html/cajaFuerte.html"></a>
+  
+  para poder acceder a cada una de las paginas HTML y poder ver los avances de la siguientes clases.
+
+3. El modulo de la carpeta 02. JS Bases llamado "generadorContrasenas.js" aparecera con errores ya que se deja un vistazo de la estructura de codigo propuesta para que los alumnos completen, al ser la primera homework de JS se deja una guia suficiente para que puedan progresar comodos en sus avances. 
+
+4. El resto de homeworks tendran comentarios suficiente sobre donde va el codigo del alumno para que propongan su propia integracion, siguiendo la guia detallada de los rise. 
+
+5. Los alumnos no deben ingresar a la carpeta build, no es necesario que accedan a esta para nada. ( excepto que se les quiera dejar libertad a la hora de construir el css del figma de las otras paginas ) - PUNTO A DISCUTIR 
+
+6. para poder que el codigo JS generado por los alumnos funcione y sea leido correctamente, es necesario que las instrucciones sean claras  
+    - deben iniciar una terminal y posicionarse en el path ( la carpeta ) "build".
+    - desde alli deben ejecutar el comando "npm install"
+    - posteriormente el comando "npm start"
+    - se inicializara un proceso en segundo plano el cual deben siempre ejecutar para que los cambios en su codigo sea leido, esta terminal la pueden minimizar mientras trabajan, NO DEBEN CERRARLA del tacho de basura "Kill terminal" ya que esto terminara el proceso y sus cambios no seran leidos por el html.
+
+7. el archivo llamado ".gitignore" se debe ignorar. 
+
+8. para subir los cambios a github, los alumnos pueden iniciar una nueva terminal directamente sobre la carpeta del PI y hacer los comando necesarios para pushear cambios.
